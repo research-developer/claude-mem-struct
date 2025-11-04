@@ -10,3 +10,7 @@ plugin/data/
 plugin/data.backup/
 package-lock.json
 private/
+
+# Git worktrees (Crystal)
+/worktrees/
+/worktree-*/
